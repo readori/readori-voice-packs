@@ -39,6 +39,9 @@ ZIP 文件，里面是 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 文�
 部分模型的许可证**未知**（上游没有任何声明，但也没有禁止使用）。它们不属于 `approved`，维护者可将其登记为
 `status: community`。Readori 只是**收集**这些模型，**不推荐**；由用户**自行添加使用**。
 
+**目前这一分级没有任何语音包。** 原有的 8 个（粤语 1 个、Piper 华研 1 个、fanchen 系列 5 个、zh-ll 1 个）因无法确认许可证，
+已于 2026-12-28 撤下；取得书面授权后才会恢复。
+
 - 模型及其训练数据的许可证**未经核实**。每个社区包都会明示：其 sidecar 与索引条目带有 `"tier": "community"`、
   `"recommended": false`、`"license": {"verified": false}` 以及三语 `notice`（en / zh-Hans / zh-Hant）；
   `readori-attribution.txt` 与包内 `LICENSE`（`registry/license-texts/COMMUNITY-NOTICE.txt`）开头是同一句声明。

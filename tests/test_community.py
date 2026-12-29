@@ -24,7 +24,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 REPO = "readori/readori-voice-packs"
 NOTICE_REL = "registry/license-texts/COMMUNITY-NOTICE.txt"
 
-COMMUNITY_IDS = {
+WITHDRAWN_IDS = {
     "yue-cantonese-v1",
     "zh-vits-zh-ll-v1",
     "zh-vits-zh-hf-fanchen-c-v1",
@@ -306,18 +306,26 @@ def _shipped():
     return registry, {m["id"]: m for m in registry.models}
 
 
-def test_shipped_community_ids_are_community_and_never_approved_or_game():
-    _, by_id = _shipped()
-    for pack_id in COMMUNITY_IDS:
+def test_withdrawn_packs_are_excluded_and_not_in_the_catalog():
+    """Withdrawn 2026-12-28: no licence can be confirmed, so they are neither listed nor distributed."""
+    registry, by_id = _shipped()
+    results = {r.entry["id"]: r for r in reg.evaluate_all(registry)}
+    index = json.loads((REPO_ROOT / "catalog" / "v1" / "index.json").read_text(encoding="utf-8"))
+    for pack_id in WITHDRAWN_IDS:
         entry = by_id[pack_id]
-        assert entry["status"] == "community", pack_id
-        assert entry["communityNote"].strip()
-        assert "excludedReason" not in entry
-        assert entry["license"]["textFile"] == NOTICE_REL
-        assert entry["minAppVersion"] == "1.1.2"
-        assert entry.get("gameCharacterVoice") is not True
-        assert entry["license"]["commercialUse"] != False  # noqa: E712 - tri-state, False is meaningful
-        assert entry["license"]["spdx"].upper() == "UNKNOWN"
+        assert entry["status"] == "excluded", pack_id
+        assert entry["excludedReason"].startswith("Withdrawn 2026-12-28"), pack_id
+        assert "communityNote" not in entry
+        assert not results[pack_id].buildable, pack_id
+    assert not WITHDRAWN_IDS & {p["id"] for p in index["packs"]}
+
+
+def test_catalog_lists_only_packs_with_a_known_licence():
+    index = json.loads((REPO_ROOT / "catalog" / "v1" / "index.json").read_text(encoding="utf-8"))
+    assert index["packs"]
+    for pack in index["packs"]:
+        assert pack["license"]["spdx"].upper() != "UNKNOWN", pack["id"]
+        assert pack.get("tier") != "community", pack["id"]
 
 
 def test_shipped_game_and_non_commercial_are_neither_community_nor_approved():
@@ -354,6 +362,6 @@ def test_shipped_all_approved_excludes_community():
     results = reg.evaluate_all(registry)
     approved = {r.entry["id"] for r in reg.select_packs(results, "all-approved")}
     community = {r.entry["id"] for r in reg.select_packs(results, "all-community")}
-    assert not approved & COMMUNITY_IDS
-    assert community <= COMMUNITY_IDS and community
+    assert approved and not approved & WITHDRAWN_IDS
+    assert not community  # the tier exists in the tooling, but nothing is listed in it
     assert all(by_id[i]["status"] == "approved" for i in approved)

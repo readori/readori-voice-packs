@@ -149,8 +149,8 @@ models:
   - yue
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: no license or provenance upstream (HF space conversion 'xiaomaiiwn'); previously excluded (2026-11-02), moved to the community tier by decision (2026-11-03). The repository catalog file is used by this entry only for the voice listing."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: no license or provenance upstream (HF space conversion 'xiaomaiiwn'); previously excluded (2026-11-02), moved to the community tier by decision (2026-11-03). The repository catalog file is used by this entry only for the voice listing."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-cantonese-hf-xiaomaiiwn.tar.bz2
     assetName: vits-cantonese-hf-xiaomaiiwn.tar.bz2
@@ -3752,8 +3752,8 @@ models:
   - zh-CN
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: Dataset licence explicitly 'Unknown'."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: Dataset licence explicitly 'Unknown'."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-zh_CN-huayan-medium.tar.bz2
     assetName: vits-piper-zh_CN-huayan-medium.tar.bz2
@@ -3951,8 +3951,8 @@ models:
   - zh-CN
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: No licence or data provenance; produced with a fast-fine-tuning framework whose base weights/data are undocumented."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: No licence or data provenance; produced with a fast-fine-tuning framework whose base weights/data are undocumented."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-vits-zh-ll.tar.bz2
     assetName: sherpa-onnx-vits-zh-ll.tar.bz2
@@ -4429,8 +4429,8 @@ models:
   - zh-CN
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-zh-hf-fanchen-C.tar.bz2
     assetName: vits-zh-hf-fanchen-C.tar.bz2
@@ -4481,8 +4481,8 @@ models:
   - zh-CN
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-zh-hf-fanchen-ZhiHuiLaoZhe.tar.bz2
     assetName: vits-zh-hf-fanchen-ZhiHuiLaoZhe.tar.bz2
@@ -4534,8 +4534,8 @@ models:
   - zh-CN
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-zh-hf-fanchen-ZhiHuiLaoZhe_new.tar.bz2
     assetName: vits-zh-hf-fanchen-ZhiHuiLaoZhe_new.tar.bz2
@@ -4587,8 +4587,8 @@ models:
   - zh-CN
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-zh-hf-fanchen-unity.tar.bz2
     assetName: vits-zh-hf-fanchen-unity.tar.bz2
@@ -4640,8 +4640,8 @@ models:
   - zh-CN
   type: vits
   appSupported: true
-  status: community
-  communityNote: "Community tier (product decision 2026-11-03): the licence and training-data provenance are UNKNOWN (not known to be prohibited) and have not been verified by Readori. Published as a GitHub Releases pack only, never as an Apple-hosted asset pack, and labelled as collected from the community and not recommended. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
+  status: excluded
+  excludedReason: "Withdrawn 2026-12-28 (product decision): no licence can be confirmed for the model or its training data, so Readori no longer lists or distributes it. Upstream finding: Hugging Face Space re-host with no licence and no data provenance."
   upstream:
     url: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-zh-hf-fanchen-wnj.tar.bz2
     assetName: vits-zh-hf-fanchen-wnj.tar.bz2

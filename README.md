@@ -49,6 +49,10 @@ Some models have an **unknown** licence (nothing is stated upstream, but nothing
 either). They are not approved, but the maintainer may list them as `status: community`. Readori
 only **collects** them; it does **not recommend** them. Users add them **at their own discretion**.
 
+**No pack is currently listed in this tier.** The eight packs that were here (one Cantonese, Piper
+huayan, five fanchen variants, zh-ll) were withdrawn on 2026-12-28, because no licence could be
+confirmed for them. They return only if a written licence is obtained.
+
 - The licence of the model and of its training data is **not verified**. Every community pack says
   so: its sidecar and index entry carry `"tier": "community"`, `"recommended": false`,
   `"license": {"verified": false}` and a localized `notice` (en / zh-Hans / zh-Hant), and
